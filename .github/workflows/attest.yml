@@ -35,7 +35,7 @@ jobs:
           echo "jar=$FILE" >> $GITHUB_OUTPUT
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: webgoat-jar
           path: ${{ steps.artifact.outputs.jar }}
